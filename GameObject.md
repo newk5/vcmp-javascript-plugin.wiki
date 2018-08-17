@@ -17,3 +17,4 @@ GameObject.alpha  -  integer | GameObject.setAlpha(int alpha, int fadeTime)
 GameObject.isStreamedForPlayer(player) -  boolean
 GameObject.model  -  integer
 GameObject.id -  integer
+GameObject.isValid() - boolean
