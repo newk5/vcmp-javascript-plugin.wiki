@@ -3,7 +3,6 @@ Vehicle.delete()
 Vehicle.detonate()
 Vehicle.respawn()
 Vehicle.damage -  VehicleDamage
-Vehicle.data
 Vehicle.syncReasonOrdinal -  integer
 Vehicle.speed -  Vector
 Vehicle.radio -  integer
@@ -35,3 +34,6 @@ Vehicle.occupant -  Player
 Vehicle.spawnPos -  Vector
 Vehicle.hasOption(int optionID) |  setOption(VehicleOption setting, boolean value)
 Vehicle.colours -  VehicleColours | setColours(int primary, int secondary)
+
+# VehicleColours
+VehicleColours.primary - integer
