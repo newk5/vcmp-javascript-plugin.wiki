@@ -1,4 +1,3 @@
-# Player
 ```
 Player.standingOnObject -  GameObject
 Player.HP -  float
