@@ -8,7 +8,6 @@ Vehicle.syncReasonOrdinal -  integer
 Vehicle.speed -  Vector
 Vehicle.radio -  integer
 Vehicle.getHandlingRule(int ruleIndex) | setHandlingRule(int ruleIndex, double value)
-Vehicle.valid -  boolean
 Vehicle.world -  integer
 Vehicle.turrentRotation -  Rotation2d
 Vehicle.pos -  Vector
