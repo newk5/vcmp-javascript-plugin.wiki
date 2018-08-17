@@ -9,6 +9,7 @@ Player.action -  integer
 Player.weaponAtSlot  -  integer
 Player.state  -  integer
 Player.id  -  integer
+Player.isValid() - boolean
 Player.ammoAtSlot -  integer
 Player.UID2 -  string
 Player.IP -  string
