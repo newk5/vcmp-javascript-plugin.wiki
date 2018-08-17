@@ -6,11 +6,11 @@ Player.armour -  float
 Player.score -  integer
 Player.cameraLocked -  boolean
 Player.action -  integer
-Player.weaponAtSlot  -  integer
+Player.getWeaponAtSlot(integer slot)  -  integer
 Player.state  -  integer
 Player.id  -  integer
 Player.isValid() - boolean
-Player.ammoAtSlot -  integer
+Player.getAmmoAtSlot(integer slot) -  integer
 Player.UID2 -  string
 Player.IP -  string
 Player.onFire -  boolean
