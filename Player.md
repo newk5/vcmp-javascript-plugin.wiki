@@ -63,10 +63,33 @@ Player.weaponSlot -  integer
 Player.money -  integer
 Player.inVehicleSlot -  integer
 Player.isStreamedForPlayer(player) -  boolean
-Player.wantedLevel -  integer
+Player.wantedLevel - integer
 Player.addSpeed(x,y,z)
 Player.ban()
 Player.forceSelect()
 Player.forceSpawn()
 Player.isCompatibleWithWorld(int world) -  boolean
 ```
+
+# PlayerImmunity
+```
+PlayerImmunity.BulletProof - integer
+PlayerImmunity.FireProof - integer
+PlayerImmunity.ExplosionProof - integer
+PlayerImmunity.CollisionProof - integer
+PlayerImmunity.MeleeProof - integer
+PlayerImmunity.CannotFall - integer
+PlayerImmunity.NoCriticals - integer
+```
+# PlayerOption
+```
+PlayerOption.Controllable - integer
+PlayerOption.CanDriveby - integer
+PlayerOption.WhiteScanlines - integer
+PlayerOption.GreenScanlines - integer
+PlayerOption.Widescreen - integer
+PlayerOption.ShowMarkers - integer
+PlayerOption.CanAttack - integer
+PlayerOption.HasMarker - integer
+PlayerOption.ChatTagsEnabled - integer
+PlayerOption.DrunkEffects - integer
