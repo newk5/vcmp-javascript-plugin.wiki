@@ -34,4 +34,4 @@ Vehicle.wrecked -  boolean
 Vehicle.occupant -  Player
 Vehicle.spawnPos -  Vector
 Vehicle.hasOption(int optionID) |  setOption(VehicleOption setting, boolean value)
-Vehicle.colours -  VehicleColours | setColours(int primary, int secondary)```
+Vehicle.colours -  VehicleColours | setColours(int primary, int secondary)
