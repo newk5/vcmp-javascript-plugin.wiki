@@ -134,3 +134,32 @@ MapBounds.maxY - float
 MapBounds.minY - float
 ---------------
 Constructor: MapBounds(float maxX, float minX, float maxY, float minY)
+```
+# WeaponField
+````
+WeaponField.Unused,
+WeaponField.FireType,
+WeaponField.Range,
+WeaponField.FiringRate,
+WeaponField.Reload,
+WeaponField.ClipSize,
+WeaponField.Damage,
+WeaponField.Speed,
+WeaponField.Radius,
+WeaponField.LifeSpan,
+WeaponField.Spread,
+WeaponField.FireOffsetX,
+WeaponField.FireOffsetY,
+WeaponField.FireOffsetZ,
+WeaponField.AnimGroup,
+WeaponField.AnimLoopStart,
+WeaponField.AnimLoopEnd,
+WeaponField.AnimFirePos,
+WeaponField.AnimTwoLoopStart,
+WeaponField.AnimTwoLoopEnd,
+WeaponField.AnimTwoFirePos,
+WeaponField.AnimBreakoutPos,
+WeaponField.ModelId,
+WeaponField.ModelTwoId,
+WeaponField.Flags,
+WeaponField.WeaponSlot
