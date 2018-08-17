@@ -1,6 +1,7 @@
 ```
 Vehicle.delete()
 Vehicle.detonate()
+Vehicle.isValid() - boolean
 Vehicle.respawn()
 Vehicle.damage -  VehicleDamage
 Vehicle.syncReasonOrdinal -  integer
