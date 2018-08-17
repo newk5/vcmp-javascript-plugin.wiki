@@ -124,4 +124,13 @@ WastedSettings.fadeColour - Colour
 WastedSettings.corpseFadeStart - integer
 WastedSettings.corpseFadeDuration - integer
 ------------
-Contructor: WastedSettings(int deathTimeMillis, int fadeTimeMillis, float fadeInSpeed, float fadeOutSpeed, Colour fadeColour, int corpseFadeStart, int corpseFadeDuration)
+Constructor: WastedSettings(int deathTimeMillis, int fadeTimeMillis, float fadeInSpeed, float fadeOutSpeed, Colour fadeColour, int corpseFadeStart, int corpseFadeDuration)
+```
+# MapBounds
+```
+MapBounds.maxX - float
+MapBounds.minX - float
+MapBounds.maxY - float
+MapBounds.minY - float
+---------------
+Constructor: MapBounds(float maxX, float minX, float maxY, float minY)
