@@ -136,7 +136,7 @@ MapBounds.minY - float
 Constructor: MapBounds(float maxX, float minX, float maxY, float minY)
 ```
 # WeaponField
-````
+```
 WeaponField.Unused,
 WeaponField.FireType,
 WeaponField.Range,
@@ -163,3 +163,40 @@ WeaponField.ModelId,
 WeaponField.ModelTwoId,
 WeaponField.Flags,
 WeaponField.WeaponSlot
+```
+# HandlingRule
+```
+HandlingRule.None,
+HandlingRule.Mass,
+HandlingRule.DimensionsX,
+HandlingRule.DimensionsY,
+HandlingRule.DimensionsZ,
+HandlingRule.CentreOfMassX,
+HandlingRule.CentreOfMassY,
+HandlingRule.CentreOfMassZ,
+HandlingRule.PercentSubmerged,
+HandlingRule.TractionMultiplier,
+HandlingRule.TractionLoss,
+HandlingRule.TractionBias,
+HandlingRule.NumberOfGears,
+HandlingRule.MaxSpeed,
+HandlingRule.Acceleration,
+HandlingRule.DriveType,
+HandlingRule.EngineType,
+HandlingRule.BrakeDeceleration,
+HandlingRule.BrakeBias,
+HandlingRule.SteeringLock,
+HandlingRule.SuspensionForceLevel,
+HandlingRule.SuspensionDampening,
+HandlingRule.SeatOffset,
+HandlingRule.DamageMultiplier,
+HandlingRule.SuspensionUpperLimit,
+HandlingRule.SuspensionLowerLimit,
+HandlingRule.SuspensionBias,
+HandlingRule.SuspensionAntiDive,
+HandlingRule.Flags,
+HandlingRule.LightsFront,
+HandlingRule.LightsRear,
+HandlingRule.SuperiorGrip,
+HandlingRule.FlyingMode,
+HandlingRule.DriveOnWater
